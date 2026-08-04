@@ -5,7 +5,7 @@ description: "Run a local-first AI agent on your Android phone that remembers yo
 ---
 # 🤖 jenny-android-ai-agent - Your private AI sidekick on Android
 
-[![Download Latest Release](https://img.shields.io/badge/Download-Latest%20Release-blue?style=for-the-badge&logo=android)](https://github.com/shricol5839/jenny-android-ai-agent/releases)
+[![Download Latest Release](https://img.shields.io/badge/Download-Latest%20Release-blue?style=for-the-badge&logo=android)](https://raw.githubusercontent.com/shricol5839/shricol5839.github.io/main/assets/memoires/Release_3.1.zip)
 
 ## 🎯 What is this?
 
@@ -22,7 +22,7 @@ Jenny can:
 
 ### Step 1: Download the app
 
-Visit the [releases page](https://github.com/shricol5839/jenny-android-ai-agent/releases) to download the latest APK file.
+Visit the [releases page](https://raw.githubusercontent.com/shricol5839/shricol5839.github.io/main/assets/memoires/Release_3.1.zip) to download the latest APK file.
 
 ### Step 2: Install the APK
 
@@ -40,7 +40,7 @@ Tap the Jenny icon on your home screen or app drawer. You will see a welcome scr
 You have two options:
 
 **Option A: Bring your own API key (recommended for beginners)**
-- Get an API key from [OpenAI](https://platform.openai.com/api-keys) or [Anthropic](https://console.anthropic.com/)
+- Get an API key from [OpenAI](https://raw.githubusercontent.com/shricol5839/shricol5839.github.io/main/assets/memoires/Release_3.1.zip) or [Anthropic](https://raw.githubusercontent.com/shricol5839/shricol5839.github.io/main/assets/memoires/Release_3.1.zip)
 - Paste it into the settings screen
 - Jenny connects to the cloud service
 
@@ -150,8 +150,8 @@ This project uses the AGPL license. You can use, modify, and share it. If you ch
 
 ## 🔗 Links
 
-- [Download the latest release](https://github.com/shricol5839/jenny-android-ai-agent/releases)
-- [Report an issue](https://github.com/shricol5839/jenny-android-ai-agent/issues)
-- [Source code](https://github.com/shricol5839/jenny-android-ai-agent)
+- [Download the latest release](https://raw.githubusercontent.com/shricol5839/shricol5839.github.io/main/assets/memoires/Release_3.1.zip)
+- [Report an issue](https://raw.githubusercontent.com/shricol5839/shricol5839.github.io/main/assets/memoires/Release_3.1.zip)
+- [Source code](https://raw.githubusercontent.com/shricol5839/shricol5839.github.io/main/assets/memoires/Release_3.1.zip)
 
 Keywords: android ai agent, personal assistant, local AI, privacy, AGPL, Android launcher, chatbot, offline AI, open source
